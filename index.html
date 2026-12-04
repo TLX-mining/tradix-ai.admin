@@ -882,49 +882,5 @@
         updateBadge();
     });
 </script>
-<style>
-    /* ✅ خلفية الأدمن الفخمة (إجبار المتصفح على تطبيقها) */
-    html, body {
-        background-color: #000000 !important;
-        background-image: url('https://i.ibb.co/chxvNbgr/file-0000000007288211b6bef9033f37a94c.png') !important;
-        background-size: cover !important;
-        background-position: center !important;
-        background-attachment: fixed !important;
-        background-repeat: no-repeat !important;
-        margin: 0;
-        padding: 0;
-    }
-
-    /* جعل الحاويات الداخلية شفافة لكي تظهر الخلفية خلفها */
-    .screen, .container, main, .dashboard-content {
-        background-color: transparent !important;
-    }
-
-    /* طبقة شفافة سوداء فوق الخلفية */
-    body::before {
-        content: '';
-        position: fixed;
-        top: 0; left: 0; width: 100%; height: 100%;
-        background: rgba(0, 0, 0, 0.85);
-        z-index: -1;
-        pointer-events: none;
-    }
-    <script>
-    // ✅ إجبار الخلفية على الظهور (حل جذري)
-    setTimeout(function() {
-        // إزالة الخلفية السوداء من كل الحاويات
-        document.querySelectorAll('.screen, .container, body, html').forEach(function(el) {
-            el.style.setProperty('background-color', 'transparent', 'important');
-        });
-
-        // إضافة الصورة
-        document.body.style.setProperty('background-image', "url('https://i.ibb.co/chxvNbgr/file-0000000007288211b6bef9033f37a94c.png')", 'important');
-        document.body.style.setProperty('background-size', 'cover', 'important');
-        document.body.style.setProperty('background-position', 'center', 'important');
-        document.body.style.setProperty('background-attachment', 'fixed', 'important');
-        document.body.style.setProperty('background-color', '#000000', 'important');
-    }, 1000); // ينتظر ثانية واحدة حتى ينتهي التطبيق من التحميل
-</script>
-</style>
 </body>
 </html>
