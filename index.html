@@ -857,7 +857,25 @@
         updateBadge();
     });
 </script>
-
+<style>
+    /* ✅ خلفية الأدمن الفخمة (شفافة) */
+    body {
+        background-color: #000000 !important;
+        background-image: url('https://i.ibb.co/chxvNbgr/file-0000000007288211b6bef9033f37a94c.png') !important;
+        background-size: cover !important;
+        background-position: center !important;
+        background-attachment: fixed !important;
+        background-repeat: no-repeat !important;
+    }
+    body::before {
+        content: '';
+        position: fixed;
+        top: 0; left: 0; width: 100%; height: 100%;
+        background: rgba(0, 0, 0, 0.85); /* يمكنك تعديل الشفافية هنا */
+        z-index: -1;
+        pointer-events: none;
+    }
+</style>
 </script>
 </body>
 </html>
