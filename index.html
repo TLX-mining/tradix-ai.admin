@@ -212,12 +212,43 @@
     </div>
 
     <div class="section-title">⚡ QUICK ACTIONS</div>
-    <div class="card" style="padding: 14px;">
-        <button class="btn-block" onclick="showScreen('sendSignalScreen')" style="margin-bottom: 8px;">📤 Send New Signal</button>
-        <!-- ✅ الزر الأزرق للتوصيات هنا (مضمون الظهور) -->
-        <button class="btn-block" onclick="showScreen('recommendationsScreen')" style="margin-bottom: 8px; background: linear-gradient(180deg, #0099FF 0%, #0066FF 100%); color: #fff; box-shadow: 0 0 15px rgba(0, 150, 255, 0.8); font-size: 16px;">💡 Recommendations (التوصيات)</button>
-        <button class="btn-block outline" onclick="showScreen('usersScreen')">👥 Manage Users</button>
-    </div>
+    <!-- ✅ بطاقة 1: الإدارة المالية والمستخدمين -->
+<div class="card" style="padding: 14px; margin-bottom: 15px;">
+    <h3 style="color: #F5C518; font-size: 15px; margin-bottom: 12px; text-align: center; font-weight: 900;">💰 الإدارة المالية والمستخدمين</h3>
+    
+    <button class="btn-block" onclick="showScreen('usersScreen')" style="width: 100%; padding: 14px; margin-bottom: 10px; background: #1F1F1F; color: #fff; border: 1px solid #444; border-radius: 10px; font-weight: 700; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 8px;">
+        👥 Manage Users
+    </button>
+    
+    <button class="btn-block" onclick="showScreen('manageInvestmentsScreen')" style="width: 100%; padding: 14px; margin-bottom: 10px; background: #1F1F1F; color: #00D084; border: 1px solid #00D084; border-radius: 10px; font-weight: 700; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 8px;">
+        💼 Manage Investments
+    </button>
+    
+    <button class="btn-block" onclick="showScreen('manageTradesScreen')" style="width: 100%; padding: 14px; background: #1F1F1F; color: #3b82f6; border: 1px solid #3b82f6; border-radius: 10px; font-weight: 700; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 8px;">
+        📈 Manage Trades (Isolated)
+    </button>
+</div>
+
+<!-- ✅ بطاقة 2: إدارة الإشارات والمحتوى -->
+<div class="card" style="padding: 14px; margin-bottom: 15px;">
+    <h3 style="color: #F5C518; font-size: 15px; margin-bottom: 12px; text-align: center; font-weight: 900;">📢 إدارة الإشارات والمحتوى</h3>
+    
+    <button class="btn-block" onclick="showScreen('sendSignalScreen')" style="width: 100%; padding: 15px; margin-bottom: 10px; background: #F5C518; color: #000; border: none; border-radius: 10px; font-weight: 900; font-size: 15px; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 8px;">
+        🚀 Send New Signal
+    </button>
+    
+    <button class="btn-block" onclick="showScreen('recommendationsScreen')" style="width: 100%; padding: 14px; margin-bottom: 10px; background: linear-gradient(180deg, #0099FF 0%, #0066FF 100%); color: #fff; box-shadow: 0 0 15px rgba(0, 150, 255, 0.8); border: none; border-radius: 10px; font-weight: 700; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 8px;">
+        💡 Recommendations (التوصيات)
+    </button>
+    
+    <button class="btn-block" onclick="showScreen('manageRecommendationsScreen')" style="width: 100%; padding: 14px; margin-bottom: 10px; background: transparent; color: #FF4757; border: 1px solid #FF4757; border-radius: 10px; font-weight: 700; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 8px;">
+        🗑️ Manage Recommendations
+    </button>
+
+    <button class="btn-block" onclick="showScreen('manageSentSignalsScreen')" style="width: 100%; padding: 14px; background: transparent; color: #FF4757; border: 1px solid #FF4757; border-radius: 10px; font-weight: 700; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 8px;">
+        🗑️ Manage Sent Signals
+    </button>
+</div>
 
     <div class="section-title">🔔 RECENT ACTIVITY</div>
     <div id="recentActivity"><div class="empty-state"><div class="icon">📭</div><h3>No Activity Yet</h3></div></div>
